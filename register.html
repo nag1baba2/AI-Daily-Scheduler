@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register — DoIt</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body class="auth-page">
+  <div class="auth-split">
+    <div class="auth-brand register-brand">
+      <div class="brand-inner">
+        <div class="logo">DoIt.</div>
+        <p class="brand-tagline">Start fresh.<br/>Stay sharp.<br/>Get it done.</p>
+        <div class="brand-dots">
+          <span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="auth-form-panel">
+      <div class="form-card">
+        <h2>Create account</h2>
+        <p class="form-sub">Join and start organizing today</p>
+
+        <div id="error-msg" class="error-banner hidden">⚠ <span id="error-text">Something went wrong</span></div>
+        <div id="success-msg" class="success-banner hidden">✓ Account created! Redirecting…</div>
+
+        <div class="field-group">
+          <label>Full Name</label>
+          <input type="text" id="name" placeholder="Mr. NRE" autocomplete="off"/>
+        </div>
+        <div class="field-group">
+          <label>Email</label>
+          <input type="email" id="email" placeholder="you@example.com" autocomplete="off"/>
+        </div>
+        <div class="field-group">
+          <label>Password</label>
+          <input type="password" id="password" placeholder="min 6 characters"/>
+        </div>
+
+        <button class="btn-primary" onclick="register()">
+          <span>Create Account</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+
+        <p class="switch-link">Already have an account? <a href="login.html">Sign in →</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

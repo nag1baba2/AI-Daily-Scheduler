@@ -1,0 +1,50 @@
+<!DOCTYPE html> <!--npm run dev (check package.json)-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login — DoIt</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body class="auth-page">
+  <div class="auth-split">
+    <div class="auth-brand">
+      <div class="brand-inner">
+        <div class="logo">DoIt.</div>
+        <p class="brand-tagline">Your tasks.<br/>Your rules.<br/>Zero noise.</p>
+        <div class="brand-dots">
+          <span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="auth-form-panel">
+      <div class="form-card">
+        <h2>Welcome back</h2>
+        <p class="form-sub">Sign in to your workspace</p>
+
+        <div id="error-msg" class="error-banner hidden">⚠ Invalid credentials</div>
+
+        <div class="field-group">
+          <label>Email</label>
+          <input type="email" id="email" placeholder="you@example.com" autocomplete="off"/>
+        </div>
+        <div class="field-group">
+          <label>Password</label>
+          <input type="password" id="password" placeholder="••••••••"/>
+        </div>
+
+        <button class="btn-primary" onclick="login()">
+          <span>Sign In</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+
+        <p class="switch-link">No account? <a href="register.html">Create one →</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
